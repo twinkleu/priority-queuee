@@ -1,0 +1,11 @@
+{
+  "name": "persistent-priority-queue",
+  "version": "1.0.0",
+  "description": "A file-backed, double-ended (min/max) priority queue implemented with two binary heaps and lazy deletion.",
+  "main": "module.js",
+  "scripts": {
+    "test": "node test.js",
+    "demo": "node example.js"
+  },
+  "license": "MIT"
+}
